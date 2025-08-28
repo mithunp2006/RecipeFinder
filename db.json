@@ -1,0 +1,326 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "title": "Classic Spaghetti Carbonara",
+      "image": "https://tse4.mm.bing.net/th/id/OIP.bdlRvxMmoijgpPPmXTMHQgHaE8?r=0&cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "category": "Pasta",
+      "ingredients": [
+        "200g spaghetti",
+        "100g pancetta",
+        "2 eggs",
+        "50g parmesan",
+        "Salt & pepper"
+      ],
+      "instructions": "Cook spaghetti until al dente. Fry pancetta until crisp. Beat eggs with parmesan. Combine pasta with pancetta off heat, then quickly mix in egg mixture. Season and serve immediately."
+    },
+    {
+      "id": 2,
+      "title": "Grilled Lemon Herb Chicken",
+      "image": "https://www.thechunkychef.com/wp-content/uploads/2021/09/Lemon-Herb-Grilled-Chicken-feat.jpg",
+      "category": "Chicken",
+      "ingredients": [
+        "2 chicken breasts",
+        "1 lemon",
+        "2 tbsp olive oil",
+        "1 tsp dried oregano",
+        "Salt & pepper"
+      ],
+      "instructions": "Marinate chicken with lemon juice, olive oil, oregano, salt, and pepper. Grill each side 6-7 minutes until cooked through. Rest and slice."
+    },
+    {
+      "id": 3,
+      "title": "Fresh Caprese Salad",
+      "image": "https://tse2.mm.bing.net/th/id/OIP.F8k5s2TvPPTo92s7-Xs6rQHaLH?r=0&cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "category": "Salad",
+      "ingredients": [
+        "Tomatoes",
+        "Fresh mozzarella",
+        "Basil leaves",
+        "Olive oil",
+        "Balsamic glaze",
+        "Salt & pepper"
+      ],
+      "instructions": "Layer sliced tomatoes and mozzarella. Top with basil, drizzle olive oil and balsamic glaze. Season to taste."
+    },
+    {
+      "id": 4,
+      "title": "Vegetable Stir-Fry",
+      "image": "https://therecipecritic.com/wp-content/uploads/2019/08/vegetable_stir_fry.jpg",
+      "category": "Vegetarian",
+      "ingredients": [
+        "Assorted veggies",
+        "Soy sauce",
+        "Garlic",
+        "Ginger",
+        "Sesame oil"
+      ],
+      "instructions": "Stir-fry garlic and ginger, add veggies, cook on high heat. Add soy sauce and a dash of sesame oil to finish."
+    },
+    {
+      "id": 5,
+      "title": "Pancakes with Maple Syrup",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.wFiUFWdnISvQFxA2ne28hQHaE8?r=0&cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "category": "Breakfast",
+      "ingredients": [
+        "Flour",
+        "Milk",
+        "Eggs",
+        "Baking powder",
+        "Sugar",
+        "Salt"
+      ],
+      "instructions": "Mix dry ingredients, add milk and eggs, whisk until smooth. Cook on a hot pan until bubbles form, flip and finish. Serve with maple syrup."
+    },
+    {
+      "id": 6,
+      "title": "Avocado Toast with Poached Egg",
+      "image": "https://tse3.mm.bing.net/th/id/OIP.p7gZJzDvNq3KOoPkbX7rNAHaE8?r=0&cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "category": "Breakfast",
+      "ingredients": ["Sourdough bread", "Avocado", "Egg", "Chili flakes", "Lemon", "Salt"],
+      "instructions": "Toast bread, smash avocado with lemon and salt, spread on toast, top with poached egg and chili flakes."
+    },
+    {
+      "id": 7,
+      "title": "Beef Tacos",
+      "image": "https://www.dinneratthezoo.com/wp-content/uploads/2018/05/ground-beef-tacos-3.jpg",
+      "category": "Mexican",
+      "ingredients": ["Tortillas", "Ground beef", "Onion", "Taco seasoning", "Lettuce", "Tomato", "Cheese"],
+      "instructions": "Cook beef with seasoning and onion. Warm tortillas. Assemble with toppings."
+    },
+    {
+      "id": 8,
+      "title": "Margherita Pizza",
+      "image": "https://cdn.loveandlemons.com/wp-content/uploads/2019/09/margherita-pizza.jpg",
+      "category": "Pizza",
+      "ingredients": ["Pizza dough", "Tomato sauce", "Mozzarella", "Basil", "Olive oil"],
+      "instructions": "Stretch dough, spread sauce, add mozzarella, bake at high heat, finish with basil and olive oil."
+    },
+    {
+      "id": 9,
+      "title": "Chicken Caesar Salad",
+      "image": "https://www.jessicagavin.com/wp-content/uploads/2022/06/chicken-caesar-salad-28-1200.jpg",
+      "category": "Salad",
+      "ingredients": ["Romaine", "Chicken", "Croutons", "Parmesan", "Caesar dressing"],
+      "instructions": "Grill chicken, toss romaine with dressing, top with sliced chicken, croutons, and parmesan."
+    },
+    {
+      "id": 10,
+      "title": "Creamy Tomato Soup",
+      "image": "https://platedcravings.com/wp-content/uploads/2017/09/Creamy-Roasted-Tomato-Basil-Soup-Plated-Cravings-4.jpg",
+      "category": "Soup",
+      "ingredients": ["Tomatoes", "Onion", "Garlic", "Cream", "Butter", "Basil"],
+      "instructions": "Sauté onion and garlic, add tomatoes and simmer, blend smooth, add cream and butter, season."
+    },
+    {
+      "id": 11,
+      "title": "Shrimp Scampi Pasta",
+      "image": "https://tse3.mm.bing.net/th/id/OIP.hmwvwt3vkCA_e0ml_M5FngHaHa?r=0&cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "category": "Seafood",
+      "ingredients": ["Shrimp", "Spaghetti", "Garlic", "Butter", "Lemon", "Parsley"],
+      "instructions": "Cook pasta. Sauté garlic in butter, add shrimp, lemon, and parsley. Toss with pasta."
+    },
+    {
+      "id": 12,
+      "title": "Masala Dosa",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.bepcXnRrP_W5dTQEaCl00AHaE8?r=0&cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "category": "South Indian",
+      "ingredients": ["Dosa batter", "Potatoes", "Onion", "Mustard seeds", "Curry leaves", "Turmeric"],
+      "instructions": "Spread batter on hot tawa, cook crispy. Fill with spiced mashed potatoes. Serve with chutney and sambar."
+    },
+    {
+      "id": 13,
+      "title": "Idli Sambar",
+      "image": "https://www.awesomecuisine.com/wp-content/uploads/2008/02/idli_sambar.jpg",
+      "category": "South Indian",
+      "ingredients": ["Idli batter", "Toor dal", "Tamarind", "Sambar powder", "Vegetables", "Mustard seeds"],
+      "instructions": "Steam idlis until soft. Cook sambar with dal, tamarind, veggies and tempering. Serve hot with idlis."
+    },
+    {
+      "id": 14,
+      "title": "Chicken Chettinad",
+      "image": "https://indiantastes.in/wp-content/uploads/2022/12/Chicken-Chettinad-Recipe-min.png",
+      "category": "South Indian",
+      "ingredients": ["Chicken", "Onion", "Tomato", "Chettinad masala", "Curry leaves", "Oil"],
+      "instructions": "Roast spices for masala. Sauté onions and tomatoes, add chicken and masala, cook till tender."
+    },
+    {
+      "id": 15,
+      "title": "Sambar",
+      "image": "https://www.whiskaffair.com/wp-content/uploads/2020/10/Sambar-2-3.jpg",
+      "category": "South Indian",
+      "ingredients": ["Toor dal", "Tamarind", "Sambar powder", "Vegetables", "Mustard seeds", "Curry leaves"],
+      "instructions": "Cook dal until soft. Prepare tamarind extract and vegetables. Add sambar powder and simmer. Temper with mustard seeds and curry leaves."
+    },
+  {
+      "id": 16,
+      "title": "Medu Vada",
+      "image": "https://i1.wp.com/vegecravings.com/wp-content/uploads/2018/02/Medu-Vada-Recipe-Step-By-Step-Instructions.jpg?fit=2357%2C1885&quality=65&strip=all&ssl=1",
+      "category": "South Indian",
+      "ingredients": ["Urad dal", "Ginger", "Green chilies", "Onion", "Curry leaves", "Oil"],
+      "instructions": "Soak and grind urad dal. Mix spices and shape doughnuts. Deep fry until golden and crisp."
+  },
+  
+  {
+    "id": 18,
+    "title": "Uttapam",
+    "image": "https://tse3.mm.bing.net/th/id/OIP.PYt3h_MvbEA-fyLQTwzYEwHaFj?r=0&cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "category": "Breakfast",
+    "ingredients": ["Dosa batter", "Onion", "Tomato", "Chili", "Coriander"],
+    "instructions": "Pour thick batter and top with chopped veggies. Cook on both sides."
+  },
+  {
+    "id": 19,
+    "title": "Ven Pongal",
+    "image": "https://www.indianveggiedelight.com/wp-content/uploads/2021/11/ven-pongal-featured.jpg",
+    "category": "Breakfast",
+    "ingredients": ["Rice", "Moong dal", "Ghee", "Pepper", "Cumin", "Cashews"],
+    "instructions": "Cook rice and dal soft; temper with ghee, pepper, cumin, and cashews."
+  },
+  {
+    "id": 20,
+    "title": "Rava Upma",
+    "image": "https://www.sharmispassions.com/wp-content/uploads/2013/04/WheatRavaUpma4.jpg",
+    "category": "Breakfast",
+    "ingredients": ["Rava", "Onion", "Green chili", "Mustard", "Curry leaves"],
+    "instructions": "Roast rava; sauté spices and onion; add water and cook fluffy."
+  },
+  {
+    "id": 21,
+    "title": "Kothu Parotta",
+    "image": "https://tse1.mm.bing.net/th/id/OIP.CwBr55BvC9Vv_ldjxs4uoAHaFj?r=0&cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "category": "Street Food",
+    "ingredients": ["Parotta", "Egg/Chicken", "Salna", "Onion", "Chili"],
+    "instructions": "Shred parotta; toss on tawa with salna and protein until coated."
+  },
+  {
+    "id": 22,
+    "title": "Adai Aviyal",
+    "image": "https://www.yummytummyaarthi.com/wp-content/uploads/2016/02/1-22.jpg",
+    "category": "Breakfast",
+    "ingredients": ["Mixed lentils", "Rice", "Veggies", "Coconut", "Curd"],
+    "instructions": "Cook lentil dosa (adai) and serve with aviyal."
+  },
+  {
+    "id": 23,
+    "title": "Appam with Coconut Milk",
+    "image": "https://indiantastes.in/wp-content/uploads/2022/12/Appam-with-Coconut-Milk.png",
+    "category": "Breakfast",
+    "ingredients": ["Appam batter", "Coconut milk", "Sugar"],
+    "instructions": "Make soft appams and serve with sweet coconut milk."
+  },
+  {
+    "id": 24,
+    "title": "Sambar Sadam",
+    "image": "https://recipes.timesofindia.com/photo/60781217.cms",
+    "category": "Rice",
+    "ingredients": ["Rice", "Toor dal", "Tamarind", "Sambar powder", "Veggies"],
+    "instructions": "Cook rice with dal and sambar mix; finish with ghee."
+  },
+  {
+    "id": 25,
+    "title": "Curd Rice (Thayir Sadam)",
+    "image": "https://tse4.mm.bing.net/th/id/OIP.5bwyvob-f_lzjgfGYwav3wAAAA?r=0&cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "category": "Rice",
+    "ingredients": ["Cooked rice", "Curd", "Milk", "Mustard", "Curry leaves"],
+    "instructions": "Mash rice with curd and a splash of milk; temper and mix."
+  },
+  {
+    "id": 26,
+    "title": "Tamarind Rice (Puliyodarai)",
+    "image": "https://3.bp.blogspot.com/-6KrKB-VtwGM/V3pl5bG1MNI/AAAAAAAAOA8/BjFtDQUpSH8z_m9qr2mjv7Zhx-9gnvrngCLcB/s1600/IMG_0229%2Bcopy.jpg",
+    "category": "Rice",
+    "ingredients": ["Cooked rice", "Tamarind paste", "Peanuts", "Spices"],
+    "instructions": "Mix rice with spiced tamarind paste and roasted peanuts."
+  },
+  {
+    "id": 27,
+    "title": "Lemon Rice (Elumichai Sadam)",
+    "image": "https://tse2.mm.bing.net/th/id/OIP.IVaYBxOMwzYmBUqe9zzimwHaE8?r=0&cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "category": "Rice",
+    "ingredients": ["Cooked rice", "Lemon", "Mustard", "Curry leaves", "Peanuts"],
+    "instructions": "Temper spices; toss rice with lemon juice and peanuts."
+  },
+  {
+    "id": 28,
+    "title": "Tomato Rice (Thakkali Sadam)",
+    "image": "https://tse1.mm.bing.net/th/id/OIP.vFU1o_x72A_Dhr7gjwn0gwHaGx?r=0&cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "category": "Rice",
+    "ingredients": ["Rice", "Tomatoes", "Onion", "Spices"],
+    "instructions": "Cook spiced tomato masala and combine with rice."
+  },
+  {
+    "id": 29,
+    "title": "Coconut Rice (Thengai Sadam)",
+    "image": "https://www.indianhealthyrecipes.com/wp-content/uploads/2021/05/coconut-rice-1024x1536.jpg",
+    "category": "Rice",
+    "ingredients": ["Cooked rice", "Fresh coconut", "Mustard", "Curry leaves"],
+    "instructions": "Temper spices and toss with grated coconut and rice."
+  },
+  {
+    "id": 30,
+    "title": "Kalkandu Sadam",
+    "image": "https://images.slurrp.com/prodarticles/ae0m137pf9.webp?impolicy=slurrp-20210601&width=1200&height=900&q=75",
+    "category": "Sweet Rice",
+    "ingredients": ["Rice", "Rock sugar", "Milk", "Ghee", "Cashews"],
+    "instructions": "Cook rice in milk; add melted rock sugar and ghee-roasted nuts."
+  },
+  {
+    "id": 31,
+    "title": "Vatha Kuzhambu",
+    "image": "https://tse1.mm.bing.net/th/id/OIP.xxOphmGVMefm9oBKgCRQuwHaJi?r=0&cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "category": "Kuzhambu",
+    "ingredients": ["Tamarind", "Manathakkali/ Sundakkai", "Spices"],
+    "instructions": "Simmer tamarind base with roasted spice paste and vathal."
+  },
+  {
+    "id": 32,
+    "title": "Puli Kuzhambu",
+    "image": "https://images.slurrp.com/prodarticles/5m1ric95iyb.webp",
+    "category": "Kuzhambu",
+    "ingredients": ["Tamarind", "Veggies", "Spices"],
+    "instructions": "Cook veggies in spicy tamarind gravy until thick."
+  },
+  {
+    "id": 33,
+    "title": "Mor Kuzhambu",
+    "image": "https://tse2.mm.bing.net/th/id/OIP.mOycds07Y290rGoMzmIG5QHaEK?r=0&cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "category": "Kuzhambu",
+    "ingredients": ["Buttermilk", "Coconut paste", "Veggies"],
+    "instructions": "Gently simmer buttermilk with coconut-spice paste; add tempered spices."
+  },
+  {
+    "id": 34,
+    "title": "Kara Kuzhambu",
+    "image": "https://tse1.mm.bing.net/th/id/OIP.yBilW6BM5lgc5YiQQ26mJQHaHC?r=0&cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "category": "Kuzhambu",
+    "ingredients": ["Tamarind", "Onion", "Garlic", "Chili"],
+    "instructions": "Spicy tamarind gravy with lots of onion and garlic."
+  },
+  {
+    "id": 35,
+    "title": "Ennai Kathirikai Kuzhambu",
+    "image": "https://tse2.mm.bing.net/th/id/OIP.IwR5vHPbMcVcawNe_pX6IQHaJ4?r=0&cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "category": "Kuzhambu",
+    "ingredients": ["Brinjal", "Tamarind", "Spice paste"],
+    "instructions": "Stuff brinjals with masala and simmer in tamarind gravy."
+  },
+  {
+    "id": 36,
+    "title": "Pepper Rasam",
+    "image": "https://i2.wp.com/www.cookingfromheart.com/wp-content/uploads/2016/09/m_DSC_0636.jpg?fit=1024%2C672",
+    "category": "Rasam",
+    "ingredients": ["Tamarind", "Pepper", "Cumin", "Garlic"],
+    "instructions": "Boil tamarind water with pepper-cumin-garlic mix; temper."
+  },
+  {
+    "id": 37,
+    "title": "Tomato Rasam",
+    "image": "https://www.vegrecipesofindia.com/wp-content/uploads/2012/01/tomato-rasam.jpg",
+    "category": "Rasam",
+    "ingredients": ["Tomato", "Tamarind", "Rasam powder"],
+    "instructions": "Crushed tomato base with tamarind and rasam spice; temper."
+  }
+]
+}
+  
